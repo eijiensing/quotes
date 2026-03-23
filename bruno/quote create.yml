@@ -1,0 +1,19 @@
+info:
+  name: quote create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:5000/api/quote?text=hi
+  params:
+    - name: text
+      value: hi
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
