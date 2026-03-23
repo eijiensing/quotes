@@ -6,7 +6,7 @@ localhost {
 	}
 
 	handle {
-		root /frontend
+		root ./frontend
 		try_files {path} /index.html
 		file_server
 	}
